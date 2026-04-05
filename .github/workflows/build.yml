@@ -3,6 +3,7 @@ name: Build and push container
 on:
   push:
     branches: [master]
+    tags: ["v*"]
 
 jobs:
   docker:
