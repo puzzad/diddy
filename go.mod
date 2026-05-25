@@ -7,4 +7,4 @@ require (
 	github.com/csmith/slogflags v1.1.0
 )
 
-require github.com/csmith/middleware v1.1.0
+require github.com/csmith/middleware v1.2.0
